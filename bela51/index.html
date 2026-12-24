@@ -10,13 +10,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#f6f4f0;--ink:#17171a;--muted:#6b6b72;--line:#dcd8d1;--ruz:#c9736b;--okr:#c99a3f;--sel:#efe7dc;--col:34rem;--pad:clamp(1.5rem,7vw,2.25rem)}
+:root{--paper:#f6f4f0;--ink:#17171a;--muted:#6b6b72;--line:#dcd8d1;--ruz:#c9736b;--okr:#c99a3f;--sel:#efe7dc;--col:34rem;--pad:clamp(2rem,9vw,2.75rem)}
 @media (prefers-color-scheme:dark){:root{--paper:#121214;--ink:#eceae6;--muted:#9a9aa2;--line:#2c2c31;--sel:#1e1c1a}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.8 Inter,system-ui,sans-serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.75 Inter,system-ui,sans-serif}
 h1,h2,h3{font-family:"Schibsted Grotesk",Inter,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.15;margin:0}
-p{margin:0 0 1.45em}
+p{margin:0 0 1.2em}
 a{color:inherit}
 ::selection{background:var(--sel)}
 .num{font-variant-numeric:tabular-nums}
@@ -26,7 +26,7 @@ a{color:inherit}
 .sec>h2{font-size:clamp(1.65rem,5.5vw,2.2rem);margin-bottom:.5em}
 h3{font-size:1.02rem;letter-spacing:0;margin:2.8rem 0 .9rem;color:var(--ruz)}
 .kicker{font-family:"Schibsted Grotesk",sans-serif;font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
-.lead{font-size:1.14rem;line-height:1.7}
+.lead{font-size:1.12rem;line-height:1.65}
 figure.plate{margin:2.8rem calc(var(--pad)*-.5)}
 figure.plate img{width:100%;border-radius:2px;display:block}
 figcaption{font-size:.8rem;line-height:1.55;color:var(--muted);margin-top:.7rem;padding:0 calc(var(--pad)*.5)}
@@ -63,7 +63,7 @@ figcaption{font-size:.8rem;line-height:1.55;color:var(--muted);margin-top:.7rem;
   <p class="kicker">Dnes</p>
   <h2>Dům</h2>
   <p class="lead">Dějiny jednoho domu v jihočeské pohraniční vsi od nejstaršího dochovaného zápisu do roku 1921, se stručným dovětkem o jeho osudu ve dvacátém století.</p>
-  <p>Bělá čp. 51 leží na severozápadním okraji vsi, západně od potoka a stranou od hlavní řady stavení. Dům stojí dodnes. Podle dnešní evidence zabírá <span class="num">190 m²</span> na parcele o výměře <span class="num">396 m²</span> a je v něm jeden byt.</p>
+  <p>Bělá čp. 51 leží na severozápadním okraji vsi, západně od potoka a stranou od hlavní řady stavení. <strong>Dům stojí dodnes.</strong> Podle dnešní evidence zabírá <span class="num">190 m²</span> na parcele o výměře <span class="num">396 m²</span> a je v něm jeden byt.</p>
   <p>Pozemek má klínovitý tvar se špičkou obrácenou k západu. Hned za východní stěnou teče potok a nedaleko na jihovýchod se stékají dva toky. Severovýchodně odtud, za potokem, se vějířem rozbíhají dlouhé úzké pásy polí, pozůstatek lánového dělení půdy ze třináctého století.</p>
   <figure class="plate">
     <img src="katastr-ref-500m.jpg" alt="Dnešní katastrální mapa okolí domu, výřez pět set metrů">
@@ -140,10 +140,10 @@ ol.tl a:hover{border-bottom-color:var(--ruz)}
 
   <h3>Z čeho se tu žilo</h3>
   <p>Starší soupis panství odhadl ves na <span class="num">7 15/16</span> usedlých. Měla <span class="num">382</span> strychů polí, sklízela <span class="num">84 a půl</span> fůry sena a obecní les měl šest jiter. Dobytka bylo zhruba čtyřicet jalovic, dvaadvacet ovcí, patnáct prasat a jedna koza.</p>
-  <p>Pak následuje věta, která o místě řekne všechno: sedláci nemají žádné dřevo, oves často nedozraje, chybí krmivo, a proto je nutná podpora panství. Bělá leží skoro sedm set metrů nad mořem.</p>
+  <p>Pak následuje věta, která o místě řekne všechno: <strong>sedláci nemají žádné dřevo, oves často nedozraje, chybí krmivo</strong>, a proto je nutná podpora panství. Bělá leží skoro sedm set metrů nad mořem.</p>
   <p>Když přišla neúroda, dolehla tvrdě. Roku 1746 bylo nutné vozit obilí z Rakouska a strych pšenice stál šest zlatých. V letech 1770 a 1771 zasáhla Čechy velká neúroda: pšenice stála deset zlatých, žito devět a půl, hrách patnáct až šestnáct.</p>
-  <p>Josef II. nechal otevřít vojenské sklady a dovézt obilí z Uher. Dobová zpráva k tomu poznamenává, že bez toho by polovina obyvatelstva zemřela hlady.</p>
-  <p>Právě v těch letech, 1770 a 1771, se zavádějí čísla popisná. Teprve tehdy vzniká čp. 51 jako údaj, pod kterým lze dům v pramenech sledovat. Všechno starší se v matrikách skrývá pod pouhým jménem vsi.</p>
+  <p>Josef II. nechal otevřít vojenské sklady a dovézt obilí z Uher. Dobová zpráva k tomu poznamenává, že <strong>bez toho by polovina obyvatelstva zemřela hlady</strong>.</p>
+  <p>Právě v těch letech, 1770 a 1771, se zavádějí čísla popisná. Teprve tehdy <strong>vzniká čp. 51 jako údaj</strong>, pod kterým lze dům v pramenech sledovat. Všechno starší se v matrikách skrývá pod pouhým jménem vsi.</p>
 </section>
 
 <section class="sec wrap" id="poddanstvi">
@@ -165,7 +165,8 @@ ol.tl a:hover{border-bottom-color:var(--ruz)}
 </section>
 
 <style>
-.gloss{border-left:2px solid var(--okr);padding:.2rem 0 .2rem 1.1rem;margin:2.2rem 0;font-size:.95rem;line-height:1.7;color:var(--muted)}
+.gloss{border-left:2px solid var(--okr);padding:.2rem 0 .2rem 1.1rem;margin:2.2rem 0;font-size:.95rem;line-height:1.65;color:var(--muted)}
+strong{font-weight:600}
 .gloss b{color:var(--ink);font-weight:600}
 </style>
 <section class="sec wrap" id="fiedler">
@@ -175,7 +176,7 @@ ol.tl a:hover{border-bottom-color:var(--ruz)}
   <p>Dne 25. května 1784 zemřela Justina Fiedlerin, manželka Thomase Fiedlera, výměnkáře v čp. 51. Bylo jí pětaosmdesát a jako příčina je uveden <em>Schlagfluss</em>, mrtvice.</p>
   <p>Dne 9. března 1787 zemřel Thomas Fiedler, osmasedmdesát let, příčina <em>gewöhnlich</em>, tedy stáří.</p>
   <div class="gloss"><b>Výměnek</b> znamená, že starý hospodář předal statek nástupci a smluvně si vymínil, co mu zbývá do smrti: světničku, příděl obilí, krávu a právo topit.</div>
-  <p>Oba byli výměnkáři. Pro dům z toho plyne jediné, ale podstatné: v čp. 51 roku 1784 někdo hospodařil a nebyli to oni. Jeho jméno neznáme.</p>
+  <p>Oba byli výměnkáři. Pro dům z toho plyne jediné, ale podstatné: <strong>v čp. 51 roku 1784 někdo hospodařil a nebyli to oni</strong>. Jeho jméno neznáme.</p>
   <p>Příjmení Fiedler mělo přitom ve vsi váhu. Gregor Fiedler byl roku 1776 zvolen bělským rychtářem a úřad držel ještě roku 1787, tedy právě v letech obou pohřbů. Byl to tedy nejspíš on, kdo ve sporu o školu vybíral od sousedů dřevné. Zda byl s výměnkáři z čp. 51 příbuzný, prameny neříkají.</p>
 </section>
 
@@ -280,7 +281,7 @@ ol.tl a:hover{border-bottom-color:var(--ruz)}
     <p class="ref">Matrika oddaných Malonty, kniha 34, snímek 181</p>
   </div>
   <p>Rodina je zpátky, Jakob je zase sedlák a farář mu píše „Herr“, což u domkářské rodiny není samozřejmost.</p>
-  <p>Dne 14. listopadu 1886, devět měsíců po svatbě, se Josefě narodil syn Leopold a jako místo narození je zapsáno Ziernetschlag č. 51. Její muž je přitom veden jako nádeník v Radinetschlagu, deset kilometrů odtud. Rodila doma u otce, ne u manžela.</p>
+  <p>Dne 14. listopadu 1886, devět měsíců po svatbě, se Josefě narodil syn Leopold a jako místo narození je zapsáno Ziernetschlag č. 51. Její muž je přitom veden jako nádeník v Radinetschlagu, deset kilometrů odtud. <strong>Rodila doma u otce, ne u manžela.</strong></p>
   <p>Čp. 51 tedy v té době nebylo jen adresou v matrice, ale místem, kam se rodina vracela.</p>
 
   <h3>Vlastní škola, 1892</h3>
@@ -289,13 +290,13 @@ ol.tl a:hover{border-bottom-color:var(--ruz)}
   <h3>Čtyři úmrtí</h3>
   <p>Dům i nadále přijímal cizí. V květnu 1894 tu zemřela Katharina Dvořáková, osmdesát let, vdova po šafáři ze Schwarzthalu, v dubnu 1903 Anton Mara, pětapadesát let, nádeník, na plicní otok.</p>
   <p>Pak přišly dvě smrti z rodiny. Dne 21. června 1904 zemřela Maria Pochlatková rozená Czotscherová, jedenasedmdesát let, na mozkovou mrtvici. V zápisu je vedena jako vdaná a Jakob je zmíněn přítomným časem jako domkář v témž domě.</p>
-  <p>Dne 12. února 1905, o osm měsíců později, zemřela Maria Strabergerová, sedmnáct let, na zánět srdeční nitroblány při kloubním revmatismu. Byla to Josefina dcera a Jakobova vnučka, a zemřela v domě svého děda.</p>
+  <p>Dne 12. února 1905, o osm měsíců později, zemřela Maria Strabergerová, sedmnáct let, na zánět srdeční nitroblány při kloubním revmatismu. Byla to Josefina dcera a Jakobova vnučka, a <strong>zemřela v domě svého děda</strong>.</p>
 </section>
 
 <section class="sec wrap" id="pascher">
   <p class="kicker">1921</p>
   <h2>Pascherovi</h2>
-  <p class="lead">Roku 1921 přišlo do každého domu v republice sčítání lidu. Arch pro čp. 51 se dochoval a v kolonce <em>Jméno majitele domu</em> stojí Pascher Franz.</p>
+  <p class="lead">Roku 1921 přišlo do každého domu v republice sčítání lidu. Arch pro čp. 51 se dochoval a v kolonce <em>Jméno majitele domu</em> stojí <strong>Pascher Franz</strong>.</p>
   <div class="tscroll"><table class="tbl">
     <thead><tr><th>Kdo</th><th>Narozen</th><th>Postavení</th></tr></thead>
     <tbody>
@@ -360,10 +361,10 @@ ol.tl a:hover{border-bottom-color:var(--ruz)}
     </svg>
     <div class="chartleg"><span><i style="background:var(--ruz)"></i> obyvatel</span><span><i style="background:var(--okr)"></i> domů</span></div>
   </div>
-  <p>Šedesát let drží ves kolem pěti set obyvatel. Roku 1950 jich je osmnáct, zatímco domů stojí ještě jednaosmdesát. Teprve pak mizí i domy: mezi lety 1950 a 1970 zaniklo ve vsi skoro padesát stavení.</p>
+  <p>Šedesát let drží ves kolem pěti set obyvatel. <strong>Roku 1950 jich je osmnáct, zatímco domů stojí ještě jednaosmdesát.</strong> Teprve pak mizí i domy: mezi lety 1950 a 1970 zaniklo ve vsi skoro padesát stavení.</p>
 
   <h3>Dům z výšky</h3>
-  <p>Na leteckém snímku z padesátých let čp. 51 stojí a má dvě křídla kolem dvora. Dnešní katastrální obrys budovy na něj sedne přesně včetně zalomení na západní straně, takže se půdorys za sedmdesát let nezměnil.</p>
+  <p>Na leteckém snímku z padesátých let čp. 51 stojí a má dvě křídla kolem dvora. Dnešní katastrální obrys budovy na něj sedne přesně včetně zalomení na západní straně, takže se <strong>půdorys za sedmdesát let nezměnil</strong>.</p>
   <p>Přímo na sever od něj stála tehdy velká čtvercová usedlost kolem dvora, která v dnešním katastru už není.</p>
   <div class="slider" id="sl">
     <img src="orto50-cp51.jpg" alt="Letecký snímek čp. 51 z padesátých let">
@@ -373,7 +374,7 @@ ol.tl a:hover{border-bottom-color:var(--ruz)}
     <span class="tag l">50. léta</span><span class="tag r">dnešní katastr</span>
   </div>
   <figcaption>Táhlem porovnáš letecký snímek z 50. let s dnešním katastrálním obrysem. Usedlost severně od čp. 51 na dnešní mapě chybí. Zdroj: CENIA, VGHMÚř Dobruška; ČÚZK.</figcaption>
-  <p style="margin-top:2.6rem">Čp. 51 je tedy jeden z domů, které zbyly.</p>
+  <p style="margin-top:2.6rem"><strong>Čp. 51 je tedy jeden z domů, které zbyly.</strong></p>
 </section>
 
 <style>
@@ -405,7 +406,7 @@ ol.tl a:hover{border-bottom-color:var(--ruz)}
     <dt>Jak dům vypadal?</dt>
     <dd><b>Víme:</b> nic. <b>Nejde dál:</b> nenašla se žádná fotografie.</dd>
   </dl>
-  <p class="vyzva">To poslední je nejcitelnější. Máme mapy, letecké snímky, katastrální obrys i přes dvacet jmen, ale ani jeden snímek domu zblízka. Pokud někde existuje, pak v soukromém albu nebo v krajanské publikaci, která není digitalizovaná.</p>
+  <p class="vyzva">To poslední je nejcitelnější. Máme mapy, letecké snímky, katastrální obrys i přes dvacet jmen, ale <strong>ani jeden snímek domu zblízka</strong>. Pokud někde existuje, pak v soukromém albu nebo v krajanské publikaci, která není digitalizovaná.</p>
  </div>
 </section>
 
