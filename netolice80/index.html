@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Netolice 80</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Dějiny domu čp. 80 na Mírovém náměstí v Netolicích od roku 1632 do roku 1921.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+:root{--paper:#f6f4f0;--ink:#17171a;--muted:#6b6b72;--line:#dcd8d1;--ruz:#c9736b;--okr:#c99a3f;--sel:#efe7dc;--col:34rem;--pad:clamp(2rem,9vw,2.75rem)}
+@media (prefers-color-scheme:dark){:root{--paper:#121214;--ink:#eceae6;--muted:#9a9aa2;--line:#2c2c31;--sel:#1e1c1a}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.75 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Schibsted Grotesk",Inter,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.15;margin:0}
+p{margin:0 0 1.2em}
+a{color:inherit}
+::selection{background:var(--sel)}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:var(--col);margin:0 auto;padding:0 var(--pad)}
+.sec{padding-top:4.5rem;padding-bottom:2rem}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec>h2{font-size:clamp(1.65rem,5.5vw,2.2rem);margin-bottom:.5em}
+h3{font-size:1.02rem;letter-spacing:0;margin:2.8rem 0 .9rem;color:var(--ruz)}
+.kicker{font-family:"Schibsted Grotesk",sans-serif;font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.lead{font-size:1.12rem;line-height:1.65}
+figure.plate{margin:2.8rem calc(var(--pad)*-.5)}
+figure.plate img{width:100%;border-radius:2px;display:block}
+figcaption{font-size:.8rem;line-height:1.55;color:var(--muted);margin-top:.7rem;padding:0 calc(var(--pad)*.5)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero figure{position:absolute;inset:0;margin:0}
+.hero img{width:100%;height:100%;object-fit:cover;filter:grayscale(.25) contrast(1.05)}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,12,.15),rgba(10,10,12,.55) 55%,rgba(10,10,12,.9))}
+.hero .inner{position:relative;width:100%;max-width:var(--col);margin:0 auto;padding:0 var(--pad) 4rem;color:#f4f2ee}
+.hero h1{font-size:clamp(3rem,15vw,5.5rem);letter-spacing:-.045em;margin:0 0 .12em}
+.hero .alt{font-family:"Schibsted Grotesk",sans-serif;font-size:clamp(1rem,4vw,1.3rem);font-weight:500;color:#cfc8bd;margin:0 0 1.5rem}
+.hero .lede{font-size:1.05rem;line-height:1.75;color:#e3dfd8;margin:0}
+.cred{position:absolute;right:.75rem;bottom:.5rem;font-size:.65rem;color:#8d8880}
+
+
+.osa{background:var(--sel);padding:4rem 0}
+.osa .wrap{max-width:38rem}
+.osa h2{font-size:clamp(1.5rem,4.8vw,1.95rem);margin-bottom:.5em}
+.osa .note{font-size:.95rem;color:var(--muted)}
+ol.tl{list-style:none;margin:2.5rem 0 0;padding:0 0 0 1.5rem;position:relative}
+ol.tl::before{content:"";position:absolute;left:.25rem;top:.5rem;bottom:.5rem;width:1px;background:var(--line)}
+ol.tl li{position:relative;padding:0 0 1.6rem}
+ol.tl li::before{content:"";position:absolute;left:-1.5rem;top:.55rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--sel);border:1.5px solid var(--ruz)}
+ol.tl li.solid::before{background:var(--ruz)}
+ol.tl li.gap::before{border-color:var(--line)}
+ol.tl .yr{font-family:"Schibsted Grotesk",sans-serif;font-weight:500;font-size:.78rem;letter-spacing:.06em;color:var(--muted);font-variant-numeric:tabular-nums;display:block}
+ol.tl .who{font-family:"Schibsted Grotesk",sans-serif;font-weight:700;font-size:1.02rem;line-height:1.3;display:block;margin:.15rem 0 .2rem}
+ol.tl .src{font-size:.86rem;color:var(--muted);line-height:1.55;display:block}
+ol.tl li.gap .who{font-weight:400;color:var(--muted);font-style:italic}
+ol.tl a{text-decoration:none;border-bottom:1px solid var(--line)}
+ol.tl a:hover{border-bottom-color:var(--ruz)}
+.legend{display:flex;flex-wrap:wrap;gap:.9rem 1.3rem;margin-top:2rem;font-size:.8rem;color:var(--muted)}
+.legend span{display:flex;align-items:center;gap:.45rem}
+.legend i{width:.55rem;height:.55rem;border-radius:50%;display:inline-block;border:1.5px solid var(--ruz);background:var(--sel);flex:none}
+.legend i.fill{background:var(--ruz)}
+.legend i.none{border-color:var(--line)}
+
+
+.gloss{border-left:2px solid var(--okr);padding:.2rem 0 .2rem 1.1rem;margin:2.2rem 0;font-size:.95rem;line-height:1.65;color:var(--muted)}
+strong{font-weight:600}
+.gloss b{color:var(--ink);font-weight:600}
+
+
+.tscroll{overflow-x:auto;margin:2.2rem 0;-webkit-overflow-scrolling:touch}
+.tbl{width:100%;border-collapse:collapse;font-size:.9rem;line-height:1.5}
+.tbl th,.tbl td{text-align:left;padding:.7rem .9rem .7rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{font-family:"Schibsted Grotesk",sans-serif;font-size:.7rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom-width:1.5px;white-space:nowrap}
+.tbl td:first-child{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted)}
+.tbl .away td{color:var(--okr)}
+.tbl .died td:last-child{color:var(--ruz)}
+.tbl em{font-style:italic}
+
+
+.quote{margin:2.6rem 0;padding:1.6rem 0 0;border-top:2px solid var(--ruz)}
+.quote .de{font-family:"Schibsted Grotesk",sans-serif;font-size:clamp(1.1rem,4vw,1.35rem);line-height:1.5;font-weight:500;margin:0 0 1.1rem}
+.quote .cs{font-size:.92rem;line-height:1.65;color:var(--muted);margin:0 0 .8rem;font-style:italic}
+.quote .ref{font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0}
+
+
+.chart{margin:2.6rem calc(var(--pad)*-.5)}
+.chart svg{width:100%;height:auto;display:block;overflow:visible}
+.chart .axis{stroke:var(--line);stroke-width:1}
+.chart .tick{font-family:"Schibsted Grotesk",sans-serif;font-size:11px;fill:var(--muted);font-variant-numeric:tabular-nums}
+.chart path.ln{fill:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:var(--len);stroke-dashoffset:var(--len);transition:stroke-dashoffset 2.2s ease-out}
+.chart.on path.ln{stroke-dashoffset:0}
+.chart path.pop{stroke:var(--ruz)}
+.chart path.hou{stroke:var(--okr)}
+.chart .mark{opacity:0;transition:opacity .6s ease-out 1.7s}
+.chart.on .mark{opacity:1}
+.chart .mark line{stroke:var(--ink);stroke-width:1;stroke-dasharray:2 3}
+.chart .mark text{font-family:"Schibsted Grotesk",sans-serif;font-size:12px;font-weight:700;fill:var(--ink)}
+.chartleg{display:flex;gap:1.3rem;font-size:.8rem;color:var(--muted);margin:.6rem 0 0;padding:0 calc(var(--pad)*.5)}
+.chartleg span{display:flex;align-items:center;gap:.4rem}
+.chartleg i{width:1rem;height:2px;display:inline-block}
+.slider{position:relative;margin:2.6rem calc(var(--pad)*-.5) .7rem;overflow:hidden;touch-action:pan-y}
+.slider img{width:100%;display:block}
+.slider .top{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}
+.slider input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.slider .bar{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.35);pointer-events:none}
+.slider .bar::after{content:"";position:absolute;top:50%;left:50%;width:2.4rem;height:2.4rem;transform:translate(-50%,-50%);border:2px solid #fff;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
+.slider .tag{position:absolute;bottom:.6rem;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.8);pointer-events:none}
+.slider .tag.l{left:.8rem}.slider .tag.r{right:.8rem}
+
+
+.nev{background:var(--sel);margin-top:0;padding:4rem 0}
+.nev h2{font-size:clamp(1.5rem,4.8vw,1.95rem);margin-bottom:.5em}
+.nev dl{margin:2.2rem 0 0}
+.nev dt{font-family:"Schibsted Grotesk",sans-serif;font-weight:700;font-size:1rem;line-height:1.35;margin-top:1.8rem}
+.nev dd{margin:.45rem 0 0;font-size:.92rem;line-height:1.65;color:var(--muted)}
+.nev dd b{color:var(--ink);font-weight:600}
+.vyzva{margin-top:3rem;padding-top:1.8rem;border-top:2px solid var(--ruz);font-size:1.02rem}
+
+
+.pram{padding-top:4rem;padding-bottom:6rem;font-size:.88rem}
+.pram h2{font-size:1.25rem;margin-bottom:1.2em}
+.pram table{width:100%;border-collapse:collapse;line-height:1.5}
+.pram th,.pram td{text-align:left;padding:.6rem .9rem .6rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+.pram th{font-family:"Schibsted Grotesk",sans-serif;font-size:.68rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.pram td:first-child{width:38%}
+.pram .fine{margin-top:2rem;color:var(--muted);font-size:.82rem;line-height:1.7}
+
+.osa ol.tl li.gap .who a{border:0}
+.quote a,.sec p a{text-decoration:underline;text-decoration-color:var(--ruz);text-decoration-thickness:1px;text-underline-offset:.2em}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <figure>
+    <img src="orto50-mesto-2200m.jpg" alt="Letecký snímek Netolic z padesátých let dvacátého století">
+    <div class="veil"></div>
+    <div class="cred">Letecký snímek, 50. léta · CENIA, VGHMÚř Dobruška</div>
+  </figure>
+  <div class="inner">
+    <h1>Netolice 80</h1>
+    <p class="alt">Mírové náměstí, do dvacátých let 19. století čp. 5</p>
+    <p class="lede">Dům v severovýchodní frontě náměstí má jádro ze šestnáctého století. Prvního hospodáře známe z roku 1632, a to jen proto, že ho písař uvedl jako souseda. Posledního, o kterém tu píšeme, z roku 1921.</p>
+  </div>
+</header>
+
+<section class="sec wrap" id="dum">
+  <p class="kicker">Dnes</p>
+  <h2>Dům</h2>
+  <p class="lead">Úzký dům do náměstí, třípodlažní, s podloubím na dva oblouky. Podle dnešní evidence má jeden byt, zastavuje <span class="num">134 m²</span> a stojí na parcele o výměře <span class="num">242 m²</span>.</p>
+  <figure class="plate">
+    <img src="katastr-dnes-180m.png" alt="Dnešní katastrální mapa okolí domu, dům je vyznačen růžově">
+    <figcaption>Dnešní katastrální mapa, výřez 180 m. Dům čp. 80 je vybarven. Zdroj: ČÚZK.</figcaption>
+  </figure>
+  <p>Zajímavější je zevnitř. Má <strong>dva mázhausy nad sebou</strong>, tedy velké vstupní síně, ve kterých se v měšťanském domě prodávalo, pracovalo a skládalo zboží. Pod nimi je sklep, jehož klenbu nese jediný pilíř uprostřed. Památkový katalog ho označuje za ojedinělý.</p>
+  <p>Průčelí naopak klame. Renesančně vypadající fasáda s atikou je <strong>obnova z roku 1993</strong>. Ještě v šedesátých letech měl dům trojúhelný štít.</p>
+</section>
+
+<section class="osa" id="osa">
+ <div class="wrap">
+  <p class="kicker">Přehled</p>
+  <h2>Kdo dům držel</h2>
+  <p class="note">Plný bod znamená držení doložené smlouvou nebo řadou zápisů. Prázdný bod je jediná zmínka: víme, že tam ten člověk byl, ale ne odkdy ani dokdy.</p>
+  <ol class="tl">
+<li class="gap"><span class="yr">před 1632</span><span class="who">neznámí hospodáři</span><span class="src">jádro domu je ze 16. století</span></li>
+<li><span class="yr">1632</span><span class="who"><a href="#stary">Jakub Libišar</a></span><span class="src">důchodní úředník, jmenován jako soused</span></li>
+<li class="gap"><span class="yr">1632–1714</span><span class="who">mezera</span><span class="src">někdy v té době nejspíš vzniklo jméno „dvořákovský“ dům</span></li>
+<li><span class="yr">1714</span><span class="who"><a href="#varecny">Matěj Hrobolter (?)</a></span><span class="src">jmenován jako soused</span></li>
+<li><span class="yr">1730</span><span class="who"><a href="#varecny">Uršula Vaňková</a></span><span class="src">vdova, celé várečné právo</span></li>
+<li class="solid"><span class="yr">po 1738 – kolem 1783</span><span class="who"><a href="#varecny">Matěj Mařík</a></span><span class="src">koupě, inventář pozůstalosti 1783</span></li>
+<li class="solid"><span class="yr">1784–1799</span><span class="who"><a href="#drazba">Josef Grüner</a></span><span class="src">dražba, 695 zlatých</span></li>
+<li class="solid"><span class="yr">1799–1804</span><span class="who"><a href="#drazba">Antonín a Terezie Dolejší</a></span><span class="src">koupě, 1 380 zlatých</span></li>
+<li class="solid"><span class="yr">1804–1821</span><span class="who"><a href="#marikovi">František a Antonie Maříkovi</a></span><span class="src">koupě, 2 430 zlatých</span></li>
+<li class="solid"><span class="yr">1821–1836</span><span class="who"><a href="#marikovi">Josef Mařík a Františka Bláhová</a></span><span class="src">dům mu koupili rodiče, svatba, sedm křtů</span></li>
+<li class="solid"><span class="yr">1836–1841</span><span class="who"><a href="#klobouk">Josef a Terezie Garkovi</a></span><span class="src">zahradník</span></li>
+<li class="solid"><span class="yr">1841–1858</span><span class="who"><a href="#klobouk">Jan a Rozálie Eisnerovi</a></span><span class="src">kloboučnický mistr, dva křty</span></li>
+<li class="solid"><span class="yr">1858–1884</span><span class="who"><a href="#holcepl">Holceplovi</a></span><span class="src">obchodníci, dvě generace</span></li>
+<li class="gap"><span class="yr">1884–1900</span><span class="who">mezera</span><span class="src">kdy a za kolik Holceplovi prodali, nevíme</span></li>
+<li class="solid"><span class="yr">1900–1921</span><span class="who"><a href="#krucek">František a Marie Krůčkovi</a></span><span class="src">kloboučník, tři sčítání a matrika</span></li>
+<li class="gap"><span class="yr">po 1921</span><span class="who">mezera</span><span class="src">prameny nejsou online, dál začínají žijící lidé</span></li>
+  </ol>
+  <div class="legend"><span><i class="fill"></i> souvisle doložené</span><span><i></i> jednotlivý zápis</span><span><i class="none"></i> mezera</span></div>
+ </div>
+</section>
+
+<section class="sec wrap" id="stary">
+  <p class="kicker">16. a 17. století</p>
+  <h2>Mezi sousedy</h2>
+  <p class="lead">Netolice patřily od poloviny 14. století Rožmberkům. Domy na náměstí byly ve městě nejdražší a od druhé poloviny 16. století se přestavovaly renesančně. Z té doby je i jádro čp. 80.</p>
+  <p>Přestavby ukončila válka. <strong>Dne 10. června 1619</strong> se u nedalekého Záblatí střetla císařská armáda se stavovským vojskem a Netolice při tom vyhořely. Asi šedesát domů, necelá třetina města, zůstalo spálených nebo pustých a ceny domů na náměstí klesly až na pětinu. Jestli hořelo i tady, žádný pramen neříká.</p>
+  <h3>Jakub Libišar, 1632</h3>
+  <p>Třináct let po požáru prodával Matěj Vagmon sousední dům, dnešní čp. 79. Smlouva určuje jeho polohu tak, jak se to tehdy dělalo, tedy podle sousedů:</p>
+  <div class="quote"><p class="de">… mezi domy Jakuba Lybissara a Ondřeje Kuneše …</p><p class="ref"><a href="https://digi.ceskearchivy.cz/119433/198">Městská kniha trhová, fol. 219</a>, psáno 1632</p></div>
+  <p>Kniha je řazená podle domů. O čtyři listy dál má nadpis „Dům Jakuba Lybissara“ a pod ním prázdno, za ním následuje dům dnešního čp. 81. <strong>Libišarův dům je tedy čp. 80.</strong> Zápis o koupi písař nikdy nedoplnil.</p>
+  <p>Libišar patřil k důvěryhodným lidem. V listopadu 1629 ho obec zvolila spolu s dalšími dvěma měšťany úředníkem obecního důchodu. Měl na starosti městské peníze a opravu radnice.</p>
+</section>
+
+<section class="sec wrap" id="varecny">
+  <p class="kicker">1714–1783</p>
+  <h2>Celovárečný dům</h2>
+  <p class="lead">Po Libišarovi následuje osmdesát let ticha. Z knih se dům vynoří zase jen díky sousedům, a to už pod vrchností Eggenberků a po nich Schwarzenberků.</p>
+  <p>Když 6. února 1714 kupoval vedlejší dům Jan Straberger, stál prý mezi domem Františka Křesťánka a domem <a href="https://digi.ceskearchivy.cz/119565/92">Matěje Hroboltera (?)</a>. Křesťánek seděl podle soupisu z roku 1730 v čp. 78. <strong>Na Hroboltera tak zbývá naše čp. 80.</strong> Je to úsudek, ne přímý zápis, a nejisté je i čtení jeho jména.</p>
+  <h3>Vdova Vaňková, 1730</h3>
+  <p>Dne 21. února 1730 sepsala městská rada domy, které měly odedávna právo vařit pivo. U každého poznamenala, jestli je právo celé, nebo poloviční. U čísla 80/5 stojí:</p>
+  <div class="quote"><p class="de">Wankin wittis {80/5} &nbsp; 1</p><p class="cs">Vaňková, vdova, [dům] 80/5, celé právo.</p><p class="ref">Pamětní kniha města Netolice, tzv. žlutá, fol. 177v, edice M. Voříškové</p></div>
+  <p>O tři měsíce později je v soupisu měšťanů na stejném místě, mezi Strabergerem a Tomášem Kankou, uvedena jménem: <strong>Uršula Vaňková, vdova</strong>. Jak se k domu dostala, nevíme. Vaňkovské smlouvy, které jsme v městských knihách našli, patří jiným domům.</p>
+  <h3>Matěj Mařík</h3>
+  <p>Dům po ní koupil Matěj Mařík, někdy po roce 1738. Víme to z pozdějšího odkazu na knihu smluv, která sama není online. Stejného jména byl jeden ze šesti měšťanů, kteří si na léta 1755 až 1760 společně pronajali <strong>tři městské pivovary</strong> a další obecní hospodářství. Přeplatili předchozího nájemce o víc než deset tisíc zlatých a skončilo to špatně. Chybělo přes tři sta strychů obilí a mezi společníky se to vleklo do roku 1782. Byl to zřejmě týž člověk, výslovně to ale nikde nestojí.</p>
+  <p>Po Maříkově smrti sepsali roku 1783 jeho majetek. V inventáři byl cín, mosaz, měď, sklo i majolika, nádobí domácnosti, které se dařilo.</p>
+</section>
+
+<section class="sec wrap" id="drazba">
+  <p class="kicker">1784–1804</p>
+  <h2>Dražba</h2>
+  <p class="lead">Dědicům dům nezůstal. V lednu 1784 se otevřela pozůstalost a 23. června přišel dům na radnici do dražby. Začínalo se na 510 zlatých.</p>
+  <p>Vydražil ho <strong>Josef Grüner za <span class="num">695</span> zlatých</strong>. <a href="https://digi.ceskearchivy.cz/119474/47">Zápis</a> o domě říká, že je celovárečný a „od starodávna dworžakowský“. Kterému Dvořákovi vděčí za jméno, nevíme. Dvořáků bylo v městské radě a mezi řemeslníky v 17. a 18. století víc a k čp. 80 je zatím nic nepoutá.</p>
+  <p>Josef Grüner se roku 1826 stal netolickým purkmistrem. Jestli to byl náš Grüner po dvaačtyřiceti letech, nebo spíš jeho syn, zápis neprozrazuje.</p>
+  <p>Dne 3. března 1799 prodal dům Antonínu a Terezii Dolejším za <span class="num">1 380</span> zlatých, tedy skoro za dvojnásobek. Kupovali ho i s vybavením:</p>
+  <div class="quote"><p class="de">… se vším tím co v něm hřebem přibito, hlínou neb vápnem zamazáno …</p><p class="ref"><a href="https://digi.ceskearchivy.cz/119474/179">Městská kniha trhová 1779–1830, snímek 179</a></p></div>
+</section>
+
+<section class="sec wrap" id="marikovi">
+  <p class="kicker">1804–1836</p>
+  <h2>Maříkovi</h2>
+  <p class="lead">Dolejší vydrželi pět let. Dne 25. (?) dubna 1804 od nich dům koupili František a Antonie Maříkovi. Smlouva už je německá a <strong>cena vyskočila na <span class="num">2 430</span> zlatých</strong>.</p>
+  <p>Za tím růstem nebyl jen dům. Stát tiskl za napoleonských válek papírové peníze, které ztrácely hodnotu, a roku 1811 skončil bankrotem. Zda byli noví Maříkovi příbuzní starého Matěje, se zatím nepodařilo zjistit.</p>
+  <h3>Dole mladí, nahoře staří</h3>
+  <p>Dne 15. března 1821 prodali František a Antonie dům Josefu a Alžbětě Maříkovým, kteří ho kupovali pro svého syna Josefa. Cena byla <span class="num">1 000</span> zlatých, tentokrát v pevné konvenční měně: <span class="num">760</span> hotově a zbytek převzetím dluhu u městského špitálu. Prodávající se z domu neodstěhovali. Kupující dostali dolní podlaží a oni si nechali</p>
+  <div class="quote"><p class="de">den lebenslänglichen unentgeldlichen Ausgeding in dem oberen Theile des Hauses, nebst zwey hölzernen Kammern, und den Boden ob dem Schüttkasten</p><p class="cs">doživotní bezplatný výminek v horní části domu, k tomu dvě dřevěné komory a půdu nad sýpkou.</p><p class="ref"><a href="https://digi.ceskearchivy.cz/119474/362">Městská kniha trhová 1779–1830, snímek 362</a></p></div>
+  <p>Jedenáct měsíců nato, <a href="https://digi.ceskearchivy.cz/5815/10">12. února 1822</a>, se třicetiletý Josef oženil. Vzal si čtyřiadvacetiletou Františku, dceru zemřelého radního protokolisty Františka Bláhy. Za deset let pokřtili <strong>sedm dětí</strong>: <a href="https://digi.ceskearchivy.cz/5809/42">Eduarda</a>, <a href="https://digi.ceskearchivy.cz/5809/56">Terezii</a>, <a href="https://digi.ceskearchivy.cz/5809/81">Karolínu</a>, <a href="https://digi.ceskearchivy.cz/5809/96">Augustina</a>, <a href="https://digi.ceskearchivy.cz/5809/117">Jana</a>, <a href="https://digi.ceskearchivy.cz/5809/158">Karla</a> a <a href="https://digi.ceskearchivy.cz/5809/185">Josefa</a>. U čtyř z nich je v matrice připsaný křížek nebo pozdější datum, nejspíš den, kdy zemřely.</p>
+  <h3>Z pětky osmdesátka</h3>
+  <p>Na jejich křtech je vidět, kdy dům změnil číslo. Augustin se v srpnu 1826 narodil v čp. 5, <strong>Jan 29. srpna 1827 už v čp. 80</strong>. Dům se nehnul, přečíslovalo se celé město. Do trhové knihy to písař poznamenal teprve 27. července 1837.</p>
+</section>
+
+<section class="sec wrap" id="klobouk">
+  <p class="kicker">1836–1858</p>
+  <h2>Zahradník a kloboučník</h2>
+  <p class="lead">Prvního července 1836 koupil dům Josef Garka s manželkou Terezií za <span class="num">1 310</span> zlatých. Garka byl zahradník na panství, jehož jméno čteme jako Čkyně (?).</p>
+  <p>Smlouva popisuje „auf dem Ringplatze sub N. Cons. 80/5“, tedy na náměstí pod číslem 80/5, dům s celým várečným právem. Roku 1837 dům zachytil stabilní katastr. Přidělil mu <strong>stavební parcelu 104</strong> a výměru 57 čtverečních sáhů, asi <span class="num">205 m²</span>. Garkovo jméno je v <a href="https://digi.ceskearchivy.cz/425389/9">seznamu</a> škrtnuté a nahrazené dalším majitelem.</p>
+  <h3>Jan Eisner</h3>
+  <p>Tím byl <a href="https://digi.ceskearchivy.cz/119558/237">od 12. června 1841</a> Jan Eisner s manželkou Rozálií. Zaplatili přesně tolik co Garka a smlouva je po třech německých zase česká. Povolání Eisnera prozradila až matrika. U křtu dcery <a href="https://digi.ceskearchivy.cz/5810/84">Alžběty</a> je na podzim 1841 zapsán jako</p>
+  <div class="quote"><p class="de">bürgl. Hutmachermeister</p><p class="cs">měšťanský kloboučnický mistr</p><p class="ref">Matrika narozených Netolice 1833–1851, snímek 84</p></div>
+  <p>Kloboučníkem byl už jeho otec Matyáš v čp. 63. Koncem roku 1843 se v domě narodil ještě syn <a href="https://digi.ceskearchivy.cz/5810/108">Alois</a>. <strong>Eisner dům držel sedmnáct let</strong>. O půl století později tu bude mít nástupce ve stejném řemesle.</p>
+</section>
+
+<section class="sec wrap" id="holcepl">
+  <p class="kicker">1858–1884</p>
+  <h2>Kupci Holceplovi</h2>
+  <p class="lead">Dne 31. října 1858 koupili dům od Eisnerových Norbert a Marie Holceplovi za <span class="num">1 755</span> zlatých. On byl z Mirovic, ona z Trhových Svinů a předtím žili ve Strachovicích.</p>
+  <p>Matriky mu říkají nejdřív kramář, později obchodník. Dcera Kateřina v domě zemřela <a href="https://digi.ceskearchivy.cz/5819/134">18. června 1863</a> v pěti letech na zánět mozku. Marie se v dubnu 1869 <a href="https://digi.ceskearchivy.cz/5816/57">vdala</a> za mezulánníka Ludvíka Nusku, tkalce lehkých látek ze lnu a vlny. Františka si v květnu 1871 <a href="https://digi.ceskearchivy.cz/5816/66">vzala</a> učitele z Čakova Václava Cipína.</p>
+  <p><strong>Měsíc po Františčině svatbě byl otec mrtvý.</strong></p>
+  <div class="quote"><p class="de">Norbert Holcepl, obchodník a majitel domu v Netolicích č. 80, rodilý z Mirovic.</p><p class="ref"><a href="https://digi.ceskearchivy.cz/5820/3">Matrika zemřelých Netolice 1871–1893, snímek 3</a>, zemřel 25. června 1871</p></div>
+  <p>Bylo mu devětačtyřicet. Lékař Kudrna zapsal hlavničku, tak se tehdy říkalo tyfu.</p>
+  <h3>Matěj a Marie</h3>
+  <p>Obchod převzal syn Matěj, který se oženil s Marií Šanderovou, dcerou hostinského. V červnu 1876 na ni byla <a href="https://digi.ceskearchivy.cz/119559/126">připsána polovina domu</a>, přičemž vdova po Norbertovi ji směla ještě deset let užívat. Druhou polovinu získal Matěj, knihy to zapsaly 5. ledna 1880.</p>
+  <p>Mezitím se dům zase naplnil dětmi. <a href="https://digi.ceskearchivy.cz/5812/125">Václav</a> se narodil roku 1876, <a href="https://digi.ceskearchivy.cz/5812/152">Jan</a> 1878, <a href="https://digi.ceskearchivy.cz/5812/184">Vojtěch</a> 1880, <a href="https://digi.ceskearchivy.cz/5812/232">Marie</a> 1882. Křest <a href="https://digi.ceskearchivy.cz/5812/258">Karolíny</a> v květnu 1884 je <strong>poslední stopa Holceplových v čp. 80</strong>.</p>
+</section>
+
+<section class="sec wrap" id="krucek">
+  <p class="kicker">1900–1921</p>
+  <h2>Kloboučník Krůček</h2>
+  <p class="lead">Kloboučník František Krůček přišel jen z jiného domu ve městě. Jeho otec Matěj dělal klobouky v čp. 56 a tam začínal i on.</p>
+  <p>Ženu si přivedl z Volyně, byla to Marie Kochtová, dcera mydláře. Oba synové, <a href="https://digi.ceskearchivy.cz/5813/10">Oldřich</a> v říjnu 1886 a <a href="https://digi.ceskearchivy.cz/5813/101">Bohumil</a> v březnu 1892, se narodili ještě ve staré dílně. Když ale František <a href="https://digi.ceskearchivy.cz/5817/64">26. května 1900</a> svědčil sestře na svatbě, podepsal se už jinak:</p>
+  <div class="quote"><p class="de">František Krůček, kloboučník v Netolicích čís. 80</p><p class="ref">Matrika oddaných Netolice 1891–1924, snímek 64</p></div>
+  <h3>Tři sčítání</h3>
+  <p><a href="https://digi.ceskearchivy.cz/634553/139">Poslední den roku 1900</a> bylo v domě zapsáno šest lidí: mistr, mistrová, dva synové, dělník Jan Odvárka až z Rychmburka a třiadvacetiletá služka Marie Pátková. <strong>Dílna i domácnost pod jednou střechou.</strong></p>
+  <p>Oldřich tehdy studoval reálku v Českých Budějovicích. O deset let později už <a href="https://digi.ceskearchivy.cz/635430/189">arch</a> dělníka neuvádí. Krůček je majitelem domu, dál vyrábí klobouky a k tomu hospodaří na polích. Synové šli na školy. Z Oldřicha je chemik v cukrovaru, Bohumil studuje obchodní akademii.</p>
+  <p>V únoru 1921 je <a href="https://digi.ceskearchivy.cz/635577/173">majitelkou</a> vdova Marie. S ní je zapsán svobodný Bohumil a u povolání má: <strong>obchodní attaché, Vyslanectví ČSR ve Varšavě</strong>. Republika byla něco přes dva roky stará a syn netolického kloboučníka ji zastupoval v Polsku.</p>
+</section>
+
+<section class="sec wrap" id="stoleti">
+  <p class="kicker">Po roce 1921</p>
+  <h2>Dvacáté století</h2>
+  <p class="lead">Jmény tu končíme. Novější prameny k domu nejsou online a brzy by začali lidé, kteří ještě žijí nebo žili nedávno.</p>
+  <p>Víme, co bylo vidět z oken. Dne 15. března 1939 radnice ohlásila německou okupaci. Podle městské kroniky <strong>lidé na náměstí plakali</strong>, než je rozehnali domů. Za čtyři dny visel na radnici prapor s hákovým křížem. V květnu 1945 se tu strhávaly německé nápisy a město v následujících dnech vítalo sovětské i americké vojáky.</p>
+  <h3>Město v číslech</h3>
+  <div class="chart" id="ch">
+    <svg viewBox="0 0 640 265" role="img" aria-label="Graf počtu obyvatel a domů v Netolicích mezi lety 1869 a 2011. Obyvatel bylo nejvíc roku 1880, 2964, nejméně roku 1950, 2050. Domů přibylo z 380 na 673.">
+      <line class="axis" x1="36" y1="222" x2="634" y2="222"></line>
+      <g class="tick" id="xticks"></g><g class="tick" id="yticks"></g>
+      <path class="ln pop" id="pPop"></path><path class="ln hou" id="pHou"></path><g class="mark" id="m50"></g>
+    </svg>
+    <div class="chartleg"><span><i style="background:var(--ruz)"></i> obyvatel</span><span><i style="background:var(--okr)"></i> domů</span></div>
+  </div>
+  <p>Nejvíc lidí měly Netolice roku 1880, kdy v čp. 80 vyrůstaly Holceplovy děti. Mezi sčítáními 1910 a 1921 jich ubylo <span class="num">453</span>, dno přišlo roku 1950. Domů bylo přitom roku 2011 skoro dvakrát tolik co v 19. století, <strong>jen v každém žije méně lidí</strong>. Rok 1961 v řadě chybí, údaj je jen za celou obec.</p>
+  <h3>Památka</h3>
+  <p>V květnu 1958 dostal dům památkovou ochranu. Evidenční list z roku 1963 popisuje v přízemí krámek a za ním dolní mázhaus s lunetami, odkud vedly dřevěné schody do horního. Na opadávající fasádě byly andílčí hlavy a čabrakové motivy. Naposledy předtím dům výrazně přestavěli ve druhé polovině 18. století, za Matěje Maříka nebo krátce po něm. Roku 1990 vyhlásil stát v Netolicích památkovou zónu.</p>
+  <div class="slider" id="sl">
+    <img src="orto-dnes-dum.jpg" alt="Současný letecký snímek náměstí s vyznačeným domem">
+    <div class="top"><img src="orto50-dum.jpg" alt="Letecký snímek náměstí z padesátých let s vyznačeným domem"></div>
+    <div class="bar"></div>
+    <input type="range" min="0" max="100" value="30" aria-label="Posuvník mezi snímkem z padesátých let a současným snímkem">
+    <span class="tag l">50. léta</span><span class="tag r">dnes</span>
+  </div>
+  <figcaption>Náměstí z letadla v padesátých letech a dnes, výřez 180 m. Obrys čp. 80 je podle dnešního katastru. Zdroj: CENIA, VGHMÚř Dobruška; ČÚZK.</figcaption>
+</section>
+
+<section class="nev" id="nevime">
+ <div class="wrap">
+  <p class="kicker">Otevřené otázky</p>
+  <h2>Co nevíme</h2>
+  <dl>
+    <dt>Po kterém Dvořákovi se domu říkalo dvořákovský?</dt>
+    <dd><b>Víme:</b> jméno se roku 1784 pokládalo za starodávné. <b>Nejde dál:</b> mezi lety 1632 a 1714 nemáme k domu jediný zápis.</dd>
+    <dt>Kdy přesně ho koupil Matěj Mařík a od koho?</dt>
+    <dd><b>Víme:</b> smlouva byla v knize založené roku 1738 na foliu 102. <b>Nejde dál:</b> tahle kniha není mezi digitalizovanými.</dd>
+    <dt>Kdo dům koupil od Holceplových?</dt>
+    <dd><b>Víme:</b> v květnu 1884 tu ještě bydleli, v květnu 1900 už tu byl Krůček a v březnu 1892 ještě ne. <b>Nejde dál:</b> digitalizované trhové knihy v osmdesátých letech končí.</dd>
+    <dt>Kdy zemřel František Krůček?</dt>
+    <dd><b>Víme:</b> mezi sčítáním na konci roku 1910 a v únoru 1921. <b>Dá se dohledat:</b> matrika zemřelých je online, ale nemá rejstřík.</dd>
+    <dt>Vyhořel dům roku 1619?</dt>
+    <dd><b>Víme:</b> jádro ze 16. století stojí. <b>Nejde dál:</b> soupis spálených domů podle jmen se nedochoval.</dd>
+  </dl>
+ </div>
+</section>
+
+<footer class="pram wrap" id="prameny">
+  <h2>Prameny</h2>
+  <div class="tscroll"><table>
+    <thead><tr><th>Pramen</th><th>Kde</th><th>Co z něj pochází</th></tr></thead>
+    <tbody>
+      <tr><td>Městské knihy trhové a kontraktů</td><td>SOkA Prachatice, AM Netolice, DigiArchiv: <a href="https://digi.ceskearchivy.cz/119433/206">119433</a>, <a href="https://digi.ceskearchivy.cz/119565/92">119565</a>, <a href="https://digi.ceskearchivy.cz/119474/47">119474</a>, <a href="https://digi.ceskearchivy.cz/119558/75">119558</a>, <a href="https://digi.ceskearchivy.cz/119559/126">119559</a></td><td>držitelé domu 1632 až 1880, ceny</td></tr>
+      <tr><td>Matriky fary Netolice</td><td>SOA Třeboň, DigiArchiv: 5809, 5810, 5812, 5813, 5815, 5816, 5817, 5819, 5820</td><td>křty, svatby a úmrtí 1822 až 1900, změna čísla</td></tr>
+      <tr><td>Stabilní katastr, 1837</td><td>DigiArchiv <a href="https://digi.ceskearchivy.cz/425389/9">425389</a></td><td>parcela 104, výměra</td></tr>
+      <tr><td>Sčítání lidu 1900, 1910, 1921</td><td>DigiArchiv <a href="https://digi.ceskearchivy.cz/634553/139">634553</a>, <a href="https://digi.ceskearchivy.cz/635430/189">635430</a>, <a href="https://digi.ceskearchivy.cz/635577/173">635577</a></td><td>Krůčkovi</td></tr>
+      <tr><td>M. Voříšková, Edice pamětní knihy města Netolice, tzv. žluté, 1630–1848</td><td>diplomová práce, JČU 2014</td><td>Libišar 1629, soupisy 1730, nájem pivovarů, purkmistr Grüner</td></tr>
+      <tr><td>J. Čížek, Pohroma netolická</td><td>bakalářská práce, JČU 2015</td><td>požár 1619 a jeho následky</td></tr>
+      <tr><td>M. Voříšková, Personální skladba městské rady v Netolicích</td><td>bakalářská práce, JČU 2013</td><td>vrchnosti města</td></tr>
+      <tr><td>A. Pilná, Kultura spaní netolických měšťanů v 18. století</td><td>diplomová práce, JČU 2014</td><td>pozůstalost Matěje Maříka 1783</td></tr>
+      <tr><td>M. Ksandr, Volnočasové aktivity v Netolicích 1880–1950</td><td>bakalářská práce, JČU 2021</td><td>okupace a osvobození podle městské kroniky</td></tr>
+      <tr><td>Památkový katalog, ÚSKP 21696/3-3683</td><td><a href="https://pamatkovykatalog.cz">pamatkovykatalog.cz</a></td><td>stavební vývoj, evidenční list 1963</td></tr>
+      <tr><td>Historický lexikon obcí</td><td><a href="https://www.czso.cz/documents/10180/20537734/130084150315.pdf">ČSÚ</a></td><td>obyvatelé a domy</td></tr>
+      <tr><td>RÚIAN, katastrální mapa, ortofoto</td><td>ČÚZK, CENIA</td><td>dnešní stav, letecké snímky</td></tr>
+    </tbody>
+  </table></div>
+  <p class="fine">Otazník v závorce znamená nejisté čtení. Odkazy vedou na konkrétní snímek v DigiArchivu.</p>
+  <p class="fine">Skeny matrik a sčítacích archů se podle podmínek archivu zveřejňovat nesmějí, proto tu nejsou. Letecké snímky z 50. let: CENIA, podklad VGHMÚř Dobruška, © MO ČR. Ortofoto a katastrální mapa: ČÚZK.</p>
+</footer>
+
+<script>
+(function(){
+  var yrs=[1869,1880,1890,1900,1910,1921,1930,1950,1961,1970,1980,1991,2001,2011];
+  var pop=[2638,2964,2805,2716,2861,2408,2272,2050,null,2098,2233,2359,2363,2331];
+  var hou=[380,396,400,400,413,415,445,500,null,490,497,607,639,673];
+  var L=36,R=634,T=26,B=222,x0=1869,x1=2011,ymax=3200;
+  function X(y){return L+(y-x0)/(x1-x0)*(R-L)}
+  function Y(v){return B-v/ymax*(B-T)}
+  function path(vals){var d="",pen=false,i;
+    for(i=0;i<vals.length;i++){
+      if(vals[i]==null){pen=false;continue}
+      d+=(pen?"L":"M")+X(yrs[i]).toFixed(1)+" "+Y(vals[i]).toFixed(1)+" ";pen=true}
+    return d.trim()}
+  function setPath(id,vals){var p=document.getElementById(id);
+    p.setAttribute("d",path(vals));
+    p.style.setProperty("--len",Math.ceil(p.getTotalLength()))}
+  setPath("pPop",pop);setPath("pHou",hou);
+  var ns="http://www.w3.org/2000/svg";
+  var xt=document.getElementById("xticks");
+  [1869,1900,1930,1950,1970,2011].forEach(function(y){
+    var t=document.createElementNS(ns,"text");
+    t.setAttribute("x",X(y));t.setAttribute("y",240);t.setAttribute("text-anchor","middle");
+    t.textContent=y;xt.appendChild(t)});
+  var yt=document.getElementById("yticks");
+  [0,1000,2000,3000].forEach(function(v){
+    var t=document.createElementNS(ns,"text");
+    t.setAttribute("x",32);t.setAttribute("y",Y(v)+4);t.setAttribute("text-anchor","end");
+    t.textContent=v;yt.appendChild(t)});
+  var m=document.getElementById("m50");
+  var ln=document.createElementNS(ns,"line");
+  ln.setAttribute("x1",X(1950));ln.setAttribute("x2",X(1950));
+  ln.setAttribute("y1",Y(2050));ln.setAttribute("y2",T-6);m.appendChild(ln);
+  var tx=document.createElementNS(ns,"text");
+  tx.setAttribute("x",X(1950)+7);tx.setAttribute("y",T);
+  tx.textContent="1950: 2 050 obyvatel, 500 domů";m.appendChild(tx);
+  var ch=document.getElementById("ch");
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(e,o){
+      if(e[0].isIntersecting){ch.classList.add("on");o.disconnect()}},{threshold:.3}).observe(ch)
+  }else{ch.classList.add("on")}
+
+  var sl=document.getElementById("sl"),inp=sl.querySelector("input"),
+      top=sl.querySelector(".top"),bar=sl.querySelector(".bar");
+  function mv(){var v=inp.value;top.style.clipPath="inset(0 "+(100-v)+"% 0 0)";bar.style.left=v+"%"}
+  inp.addEventListener("input",mv);mv();
+})();
+</script>
+</body>
+</html>
